@@ -1,0 +1,11 @@
+import math
+
+total3 = sum(3 * n for n in range(1, 334))
+
+total5 = sum(5*n for n in range(1, 200))
+
+total15 = sum(15 * n for n in range(1, 67))
+
+final = total3 + total5 - total15
+
+print(final)
